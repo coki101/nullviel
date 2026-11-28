@@ -1,7 +1,7 @@
 // Public token configuration. Never put private keys or API secrets here.
 window.VEIL = {
   // Official Solana token mint (public contract address).
-  mint: "3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump",
+  mint: "",
   // Paste the complete official Pump.fun coin URL here.
   // Used by both Pump.fun and Chart. Empty: derive the link from mint.
   pumpfunUrl: '',

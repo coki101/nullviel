@@ -7,7 +7,8 @@ test('token destinations and full address configuration', async () => {
   const js = await readFile(new URL('./public/config.js', import.meta.url), 'utf8');
   const w = {};
   new Function('window', js)(w);
-  const mint = w.VEIL.mint;
+  // Fixed public-key fixture: tests must pass even before a token is configured.
+  const mint = 'So11111111111111111111111111111111111111112';
   const url = 'https://pump.fun/coin/' + mint + '?ref=test';
   assert.deepEqual(w.resolveVeilLinks({mint,pumpfunUrl:url}), {mint,pumpfun:url,chart:url,solscan:'https://solscan.io/token/'+mint});
   assert.equal(w.resolveVeilLinks({mint,pumpfunUrl:''}).chart,'https://pump.fun/coin/'+mint);

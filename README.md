@@ -1,6 +1,6 @@
 # NULLVEIL AI v3.0
 
-Complete local web demo, adapted to Solana. No real AI inference, API keys, dependencies or payments.
+Local web interface, adapted to Solana. No real AI inference, API keys, dependencies or payments.
 
 ## Start (Windows / macOS / Linux)
 
@@ -15,7 +15,7 @@ Open http://localhost:3000. Set `PORT` to override the port for hosting. The Nod
 
 ## Configuration
 
-Edit `public/config.js` when the official token exists. `mint` is the Solana token mint, `pair` is the DexScreener pair, and `x`, `telegram`, `github` are optional HTTPS social links. Do not enter a private key or seed phrase. Without a mint the interface shows a pending contract. The chart remains illustrative even after configuring a mint. Phantom connection is optional; it requests only the public key. No signature, transaction, custody, staking or payouts are implemented.
+Edit `public/config.js` to configure the official token. `mint` is the Solana token mint and is displayed in full in the header. `pumpfunUrl` accepts the full official HTTPS Pump.fun coin URL and is used by both Pump.fun and Chart; if empty, the coin URL is derived from the mint. Solscan is always derived from the mint. `x`, `telegram`, `github` are optional HTTPS social links. Do not enter a private key or seed phrase. Without a mint the interface shows a pending contract. The chart remains illustrative even after configuring a mint. Phantom connection is optional; it requests only the public key. No signature, transaction, custody, staking or payouts are implemented.
 
 ## Features and architecture
 

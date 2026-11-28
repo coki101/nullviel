@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+<defs>
+<radialGradient id="shell" cx="32%" cy="22%" r="85%"><stop stop-color="#fff"/><stop offset=".35" stop-color="#e4eeeb"/><stop offset=".7" stop-color="#859b98"/><stop offset="1" stop-color="#263c3a"/></radialGradient>
+<linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#edf7f3"/><stop offset=".5" stop-color="#a2b9b3"/><stop offset="1" stop-color="#263d38"/></linearGradient>
+<radialGradient id="glass" cx="40%" cy="15%" r="95%"><stop stop-color="#45645d"/><stop offset=".3" stop-color="#152b29"/><stop offset=".7" stop-color="#071211"/><stop offset="1" stop-color="#020504"/></radialGradient>
+<linearGradient id="shine" x2=".6" y2="1"><stop stop-color="#fff" stop-opacity=".48"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="aura"><stop stop-color="#76ffd1" stop-opacity=".55"/><stop offset="1" stop-color="#76ffd1" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<ellipse cx="322" cy="529" rx="172" ry="49" fill="url(#aura)"/><ellipse cx="322" cy="525" rx="92" ry="15" fill="none" stroke="#5dffc1" stroke-width="2" opacity=".55"/>
+<path d="M279 446 Q320 472 362 446 L346 494 Q320 508 294 494Z" fill="#5dffd0" opacity=".16"/>
+<g transform="rotate(-10 320 320)">
+<ellipse cx="320" cy="109" rx="81" ry="23" fill="none" stroke="#6bffd0" stroke-width="8" filter="url(#glow)"/><ellipse cx="320" cy="109" rx="80" ry="22" fill="none" stroke="#e1fff3" stroke-width="3"/>
+<path d="M321 128 L321 161" stroke="#9db5ac" stroke-width="7"/>
+<!-- Ceramic fins and metallic hinges -->
+<path d="M176 300 Q108 268 78 310 Q60 338 103 368 L174 381Z" fill="url(#metal)" stroke="#617b72" stroke-width="3"/>
+<path d="M457 292 Q531 251 555 290 Q578 321 534 358 L465 382Z" fill="url(#shell)" stroke="#667c76" stroke-width="3"/>
+<ellipse cx="477" cy="331" rx="34" ry="47" fill="#172e29" transform="rotate(24 477 331)"/><ellipse cx="490" cy="327" rx="15" ry="24" fill="#8affd5" filter="url(#glow)" transform="rotate(24 490 327)"/>
+<ellipse cx="319" cy="310" rx="169" ry="159" fill="url(#shell)" stroke="#839b92" stroke-width="2"/>
+<path d="M211 191 Q330 138 435 209 M402 167 Q457 220 466 292 M205 422 Q318 462 413 421" fill="none" stroke="#435b54" stroke-opacity=".65" stroke-width="3"/>
+<path d="M190 254 Q218 201 303 204 Q391 205 432 263 Q447 316 408 359 Q356 408 260 384 Q177 361 175 307 Q174 278 190 254Z" fill="#273e38" stroke="#d5e7df" stroke-width="7"/>
+<path d="M194 257 Q223 212 303 215 Q385 216 422 268 Q435 315 398 353 Q349 394 263 373 Q187 352 187 306 Q185 281 194 257Z" fill="url(#glass)"/>
+<path d="M205 269 Q237 227 304 229 Q343 230 371 243 Q313 237 255 271 Q228 289 205 269Z" fill="url(#shine)"/>
+<g fill="none" stroke="#79ffd0" stroke-width="10" stroke-linecap="square" stroke-linejoin="miter" filter="url(#glow)"><path d="M233 309 L243 309 243 296 254 296 254 285 265 285 265 297 276 297 276 309 286 309"/><path d="M334 309 L344 309 344 296 355 296 355 285 366 285 366 297 377 297 377 309 387 309"/><path d="M294 337 Q309 351 324 337" stroke-width="5"/></g>
+<path d="M433 236 L433 214 447 226 447 248" stroke="#26423c" stroke-width="4" fill="none"/>
+<ellipse cx="321" cy="444" rx="63" ry="20" fill="#192f29" stroke="#6d8d80" stroke-width="4"/><ellipse cx="321" cy="449" rx="47" ry="13" fill="#8bffda" filter="url(#glow)"/><ellipse cx="321" cy="449" rx="36" ry="8" fill="#1f8d70"/>
+</g></svg>

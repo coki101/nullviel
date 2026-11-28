@@ -4,7 +4,7 @@ window.VEIL = {
   mint: "CRppwnv8jq9mF271QrGb6Zng4NCMZ2Muw5hTydBWpump",
   // Paste the complete official Pump.fun coin URL here.
   // Used by both Pump.fun and Chart. Empty: derive the link from mint.
-  pumpfunUrl: '',
+  pumpfunUrl: 'https://pump.fun/coin/CRppwnv8jq9mF271QrGb6Zng4NCMZ2Muw5hTydBWpump?highlight_callout=f19c6052-b9f0-467b-b554-a8cfe43acdaf',
   x: "",
   telegram: "",
   github: "",
